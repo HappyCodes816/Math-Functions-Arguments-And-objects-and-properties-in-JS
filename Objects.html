@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects</title>
+</head>
+<body>
+    <h1>JS Objects and Properties</h1>
+
+    <p>Objects are collections of properties, and a property is an association between a name (or key) and a value. The value can be a function, which is then known as a method.</p>
+
+    <p>You can use .property or ["property"] to access object properties.</p>
+
+    <p id="Rivals">Rivals</p>
+
+    <script>
+
+        //  Create an object
+        var person = {
+             firstname: "Rivals",
+             age : 30,
+             
+        
+        
+        };
+
+        // display some data from the object:
+        document.getElementById("Rivals").innerHTML = person.firstname + " am " + person.age + " years old";
+    </script>
+</body>
+</html>
